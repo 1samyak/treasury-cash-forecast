@@ -1,0 +1,20 @@
+{
+  "start": "2026-01-01",
+  "end": "2026-01-04",
+  "opening_cash": "100",
+  "minimum_cash": "20",
+  "flows": [
+    {
+      "id": "A",
+      "date": "2026-01-02",
+      "amount": "-90",
+      "status": "committed"
+    },
+    {
+      "id": "B",
+      "date": "2026-01-02",
+      "amount": "40",
+      "status": "planned"
+    }
+  ]
+}
